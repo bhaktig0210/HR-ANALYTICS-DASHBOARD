@@ -116,14 +116,9 @@ HR-Analytics-Dashboard/
 │
 ├── Images/
 │   ├── Dashboard.png
-<img width="1326" height="742" alt="image" src="https://github.com/user-attachments/assets/dd463432-a387-4d29-8d0a-ff0998c1f1b7" />
-
 │   ├── Attrition_Analysis.png
-<img width="257" height="117" alt="image" src="https://github.com/user-attachments/assets/4f17efe7-8122-45bf-a08b-ce1ded22726c" />
-
 │   └── Employee_Overview.png
-<img width="262" height="126" alt="image" src="https://github.com/user-attachments/assets/8c3467ec-6792-4f16-871a-6557f4190292" />
-
+|
 ├── README.md
 │
 └── LICENSE
